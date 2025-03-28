@@ -26,6 +26,7 @@ header {
     max-height: 120px;
     text-decoration: none;
     padding: 0;
+    fill: white;
   }
   
   nav ul {

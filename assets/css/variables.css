@@ -1,15 +1,15 @@
 /* Global Variables */
 :root {
     /* 🎨 Colors */
-    --color1: #EEDEC5; /* Light color 93866B bdbab8 braun 7D3D3B 825B3F 424547*/
-    --color2: #be4343; /* Background color bdbab8 */
-    --color3: #7D3D3B; /* Text color ffbe98 */ 
-    --color4: #be4343; /* Secondary color */ 
-    --color5: #94a668;  /* call to action 94a668*/
+    --color1: #F4EAE0; /* Light color */
+    --color2:  #A8C69F; /* Background color  */
+    --color3: #A67C52; /* Text color ffbe98 */ 
+    --color4: #A48D9E; /* Secondary color */ 
+    --color5: #7BAF9A;  /* call to action 94a668*/
     
     /* 🖋️ Fonts */
-    --font-primary: 'Playfair Display', sans-serif;
-    --font-secondary: 'Lora', sans-serif;
+    --font-primary: 'Dancing Script', sans-serif;
+    --font-secondary: 'Josefin Sans', sans-serif;
 
     /* 🏗️ Layout Defaults  */
     --border-radius: 0;
@@ -25,7 +25,14 @@
     --fontsize-tablet-h1: 7rem;
     --fontsize-tablet-p: 1.5rem;
     --fontsize-tablet-h2: 5rem;
+
+        /* Border */
+        --border-radius1: 5px;
+        --border-radius2: 15px;
 }
+
+
+
 
 @media (max-width: 768px) {
     :root {

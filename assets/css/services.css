@@ -26,6 +26,7 @@
     padding: 20px;
     text-align: center;
     transition: transform 0.7s ease, box-shadow 0.5s ease;
+    border-radius: 10px;
   }
   
   .service-box:hover {
@@ -51,10 +52,32 @@
     color: black;
   }
 
-  .service-box .material-icons {
-    font-size: var(--fontsize-h3);
-    color: var(--color5)
+  .service-box img {
+    max-width: 80%;
   }
+
+  .cta-button {
+    background: var(--color5);
+    display: inline-block;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+  }
+  
+  .cta-button:hover {
+    font-weight: bold;
+  }
+
+  .hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1.5s ease-out, transform 3s ease-out;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
 
   @media (max-width: 768px) {
     .service-grid {
