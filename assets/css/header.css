@@ -6,7 +6,7 @@ header {
   text-align: center;
   display: flex;
  justify-content: space-between;
- padding: 10px 15%; /* Adjusted padding to avoid overflow */
+ padding: 10px 10px; /* Adjusted padding to avoid overflow */
  align-items: center;
  position: fixed;
  top: 0;
@@ -57,6 +57,7 @@ header {
   }
   
     /* Hamburger Menu Button */
+
     .menu-toggle {
       background: none;
       border: none;
@@ -64,15 +65,21 @@ header {
       cursor: pointer;
       display: none; /* Hidden by default on larger screens */
       color: var(--color1);
+      margin-left: auto;
+      position: relative;
+      right: 0;
     }
 
 
 /* Mobile Navigation */
 @media (max-width: 768px) {
+
   .menu-toggle {
     display: block;      /* Show button on smaller screens */
-    top: 30px;
-    right: 2%;
+    margin-left: auto;
+    position: relative;
+    right: 1rem;
+    top: 0;
   }
 
   nav ul {
@@ -80,7 +87,7 @@ header {
     flex-direction: column;
     position: absolute;
     top: 30px; /* Adjust based on header height */
-    right: 2%;
+    right: 0;
     background: var(--color1);
     padding: 5px;
     width: 200px;

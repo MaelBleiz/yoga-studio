@@ -11,9 +11,20 @@ document.addEventListener("DOMContentLoaded", () => {
           console.log("menuToggle found! Adding event listener...");
           observer.disconnect(); // Stop observing once found
 
-          menuToggle.addEventListener("click", () => {
+          menuToggle.addEventListener("click", (event) => {
+              event.stopPropagation();
               console.log("Menu toggle clicked");
               nav.classList.toggle("active");
+          });
+
+          // Close nav when clicking outside
+          document.addEventListener("click", function(event) {
+              if (nav.classList.contains("active")) {
+                  // If click is outside nav and menuToggle
+                  if (!nav.contains(event.target) && !menuToggle.contains(event.target)) {
+                      nav.classList.remove("active");
+                  }
+              }
           });
       }
   });
