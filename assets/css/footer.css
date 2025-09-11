@@ -23,6 +23,12 @@
     margin: 0;
     display: flex;
     flex-wrap: wrap;
+        /* Override header positioning styles */
+    position: static !important;
+    top: auto !important;
+    right: auto !important;
+    background: transparent !important;
+    width: auto !important;
   }
 
   .footer nav ul li {
