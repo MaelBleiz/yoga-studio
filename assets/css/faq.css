@@ -38,6 +38,7 @@
   }
   
   .faq-question h3 {
+    text-align: center;
     margin: 0;
     font-size: var(--fontsize-h3);
     font-family: var(--font-secondary);
@@ -45,6 +46,7 @@
   }
   
     .faq-answer {
+      text-align: center;
     display: none;
     padding: 10px 15px;
     background-color: white;
@@ -110,7 +112,7 @@
   
   .faq-answer {
     padding: 8px 12px;
-    font-size: 0.9rem;
+    font-size: 1rem;
   }
 }
 

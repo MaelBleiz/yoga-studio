@@ -2,7 +2,7 @@
 
 header {
   background: transparent;
-  color: var(--color1);
+  color: black;
   text-align: center;
   display: flex;
  justify-content: space-between;
@@ -92,6 +92,7 @@ header {
     padding: 5px;
     width: 200px;
     text-align: center;
+    border-radius: var(--border-radius2);
   }
 
   nav ul li {
@@ -100,7 +101,7 @@ header {
   }
 
   nav ul li a {
-    color: white;
+    color: black;
     display: block;
     font-size: var(--fontsize-h3);
   }
