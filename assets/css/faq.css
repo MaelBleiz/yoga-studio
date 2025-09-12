@@ -73,8 +73,63 @@
 
 /* Media Queries for FAQ Section */
 
-/* Mobile devices (up to 768px): stack FAQ content and image vertically */
-@media (max-width: 768px) {
+/* Very narrow screens (up to 400px): ultra-compact layout */
+@media (max-width: 400px) {
+  .faq-section {
+    padding: 10px 5px;
+    margin: 0;
+  }
+  
+  .faq-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  
+  .faq-content {
+    width: 100% !important;
+    padding-right: 0 !important;
+    order: 2;
+  }
+  
+  .faq-image {
+    width: 90%;
+    max-width: 250px;
+    order: 1;
+  }
+  
+  .faq-section h2 {
+    font-size: 1.5rem !important;
+    margin-bottom: 0.8rem;
+  }
+  
+  .faq-question {
+    padding: 8px !important;
+    margin-bottom: 10px;
+  }
+  
+  .faq-question h3 {
+    font-size: 1rem !important;
+  }
+  
+  .faq-answer {
+    display: none !important;
+    padding: 6px 8px !important;
+    font-size: 0.85rem !important;
+    margin-top: 3px;
+  }
+  
+  .faq-answer.active {
+    display: block !important;
+  }
+  
+  .faq-item {
+    margin-bottom: 15px;
+  }
+}
+
+/* Mobile devices (401px to 768px): stack FAQ content and image vertically */
+@media (min-width: 401px) and (max-width: 768px) {
   .faq-section {
     padding: 15px;
   }

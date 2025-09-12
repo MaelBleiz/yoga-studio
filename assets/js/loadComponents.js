@@ -22,12 +22,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const components = [
       
         { selector: "#header", file: pathPrefix + "components/header.html" },
-        { selector: "#hero", file: "components/hero.html" },
         { selector: "#prices", file: "components/plans.html" },
         { selector: "#services", file: "components/services.html" },
         { selector: "#location", file: "components/location.html" },
         { selector: "#footer", file: "components/footer.html" },
-        { selector: "#FAQ", file: "components/FAQ.html" },
 
 
        //  { selector: "#contact", file: "components/contact.html" } 
