@@ -2,10 +2,10 @@
 :root {
     /* 🎨 Colors */
     --color1: #F4EAE0; /* Light color */
-    --color2:  #A8C69F; /* Background color  */
-    --color3: #A67C52; /* Text color ffbe98 */ 
-    --color4: #A48D9E; /* Secondary color */ 
-    --color5: #7BAF9A;  /* call to action 94a668*/
+    --color2:  #8BC53E; /* Background color  */
+    --color3: #9287BF; /* Text color ffbe98 */ 
+    --color4: #8F8FBF ; /* Secondary color */ 
+    --color5: #5E4EA1;  /* call to action 94a668*/
     
     /* 🖋️ Fonts */
     --font-primary: 'Dancing Script', sans-serif;
