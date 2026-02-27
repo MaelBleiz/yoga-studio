@@ -11,7 +11,7 @@
 
 .pricing {
     display: grid;
-    grid-template-columns: repeat(3, 300px);
+    grid-template-columns: repeat(3, minmax(0, 320px));
     gap: 20px;
     justify-content: center;
     margin: 0 auto; /* Centers the section */
@@ -29,7 +29,9 @@
     background-color: var(--color1);
     padding: 30px;
     text-align: center;
-    width: 300px;
+    width: 100%;
+    max-width: 320px;
+    box-sizing: border-box;
     position: relative;
     transition: transform 0.3s ease-in-out;
     display: flex;
@@ -109,6 +111,6 @@
 
 @media (min-width: 769px) and (max-width: 1024px) {
     .pricing {
-        grid-template-columns: repeat(2, 300px);
+        grid-template-columns: repeat(2, minmax(0, 320px));
     }
 }
