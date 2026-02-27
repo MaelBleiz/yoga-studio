@@ -10,11 +10,10 @@
 }
 
 .pricing {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
     gap: 20px;
     justify-content: center;
-    flex-wrap: wrap;
-    
     margin: 0 auto; /* Centers the section */
 }
 
@@ -101,5 +100,15 @@
     .pricing-section {
         padding: 15%;
         margin-top: 15%;
+    }
+
+    .pricing {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .pricing {
+        grid-template-columns: repeat(2, 300px);
     }
 }

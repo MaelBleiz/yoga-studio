@@ -35,26 +35,27 @@ header {
     fill: white;
   }
   
-  nav ul {
+  header nav ul {
     list-style: none;
     padding: 0 40px;
     margin: 0;
     display: flex;
+    gap: 1.75rem;
   }
   
-  nav ul li {
-    display: inline;
-    margin: 0 10px;
+  header nav ul li {
+    display: block;
+    margin: 0;
   }
   
-  nav ul li a {
+  header nav ul li a {
     color: white;
     text-decoration: none;
     font-size: var(--fontsize-p);
     transition: color 0.3s ease-in-out;
   }
 
-  nav ul li a:hover {
+  header nav ul li a:hover {
     color: var(--color2);
   }
 
@@ -93,7 +94,7 @@ header {
     top: 0;
   }
 
-  nav ul {
+  header nav ul {
     display: none; /* Hide menu by default */
     flex-direction: column;
     position: absolute;
@@ -101,26 +102,28 @@ header {
     margin-top: 10px;
     right: 0;
     background: var(--color1);
-    padding: 5px;
+    padding: 8px;
     width: 280px;
     text-align: center;
     border-radius: var(--border-radius2);
+    gap: 0;
   }
 
-  nav ul li {
+  header nav ul li {
     display: block;
     padding: 10px 0;
   }
 
-  nav ul li a {
+  header nav ul li a {
     color: black;
     display: block;
     font-size: var(--fontsize-p);
   }
 
   /* Show menu when active */
-  nav.active ul {
+  header nav.active ul {
     display: flex;
+    flex-direction: column;
   }
 
 }
@@ -141,11 +144,11 @@ header {
     font-size: var(--fontsize-h2);
   }
 
-  nav ul {
+  header nav ul {
     width: 200px;
   }
 
-  nav ul li a {
+  header nav ul li a {
     font-size: var(--fontsize-h3);
   }
 }
