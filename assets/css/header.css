@@ -6,7 +6,7 @@ header {
   text-align: center;
   display: flex;
  justify-content: space-between;
- padding: 10px 10px; /* Adjusted padding to avoid overflow */
+ padding: 16px 20px; /* Slightly more breathing room */
  align-items: center;
  position: fixed;
  top: 0;
@@ -22,8 +22,14 @@ header {
     color: black;
   }
   
+  header a {
+    display: flex;
+    align-items: center;
+    padding: 6px 0;
+  }
+
   header .logo {
-    max-height: 120px;
+    max-height: 150px;
     text-decoration: none;
     padding: 0;
     fill: white;
@@ -71,11 +77,16 @@ header {
     }
 
 
-/* Mobile Navigation */
-@media (max-width: 768px) {
+/* Collapsed Navigation (Hamburger) */
+@media (max-width: 1450px) {
+
+  header nav {
+    position: relative;
+  }
 
   .menu-toggle {
     display: block;      /* Show button on smaller screens */
+    font-size: 3.5rem;
     margin-left: auto;
     position: relative;
     right: 1rem;
@@ -86,11 +97,12 @@ header {
     display: none; /* Hide menu by default */
     flex-direction: column;
     position: absolute;
-    top: 30px; /* Adjust based on header height */
+    top: 100%;
+    margin-top: 10px;
     right: 0;
     background: var(--color1);
     padding: 5px;
-    width: 200px;
+    width: 280px;
     text-align: center;
     border-radius: var(--border-radius2);
   }
@@ -103,7 +115,7 @@ header {
   nav ul li a {
     color: black;
     display: block;
-    font-size: var(--fontsize-h3);
+    font-size: var(--fontsize-p);
   }
 
   /* Show menu when active */
@@ -117,8 +129,23 @@ header {
 @media (max-height: 500px) and (orientation: landscape) {
   
   header .logo {
-    max-height: 60px; /* Reduced from 120px for landscape */
+    max-height: 70px; /* Reduced for landscape */
   }
   
 
+}
+
+/* Smaller screens: larger tap targets */
+@media (max-width: 768px) {
+  .menu-toggle {
+    font-size: var(--fontsize-h2);
+  }
+
+  nav ul {
+    width: 200px;
+  }
+
+  nav ul li a {
+    font-size: var(--fontsize-h3);
+  }
 }
