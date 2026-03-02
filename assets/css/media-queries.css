@@ -2,7 +2,7 @@
 /* Mobile devices (up to 768px): stack image and text vertically */
 @media (max-width: 768px) {
     	header .logo {
-		max-height: 70px;
+		max-height: 60px;
 		width: auto;
 	}
 
@@ -69,6 +69,11 @@
 
 /* Tablet devices (769px to 1024px): row layout, moderate gap */
 @media (min-width: 769px) and (max-width: 1024px) {
+	header .logo {
+		max-height: 80px;
+		width: auto;
+	}
+
     .image-text-container {
         display: flex;
 		flex-direction: column;
