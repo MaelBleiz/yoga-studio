@@ -97,20 +97,3 @@
         17% 93%, 8% 72%, 0% 50%, 8% 28%, 17% 7%, 37% 18%
     ); /* Creates a spiked/star shape */
 }
-
-@media (max-width: 768px) {
-    .pricing-section {
-        padding: 15%;
-        margin-top: 15%;
-    }
-
-    .pricing {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (min-width: 769px) and (max-width: 1024px) {
-    .pricing {
-        grid-template-columns: repeat(2, minmax(0, 320px));
-    }
-}

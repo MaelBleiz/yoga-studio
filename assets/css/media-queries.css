@@ -27,6 +27,28 @@
 	.image-text-section {
 		padding: 8% 2%;
 	}
+
+	/* Pricing cards */
+	.pricing-section {
+		padding: 15%;
+		margin-top: 15%;
+	}
+	.pricing {
+		grid-template-columns: 1fr;
+	}
+
+	/* Service cards */
+	.service-grid {
+		grid-template-columns: 1fr;
+		gap: 20px;
+		justify-items: center;
+	}
+	.service-box {
+		max-width: 420px;
+	}
+	.service-box img {
+		height: 300px;
+	}
 	body {
 		font-size: 16px;
 	}
@@ -57,6 +79,22 @@
 	}
 	.image-text-section {
 		padding: 8% 2%;
+	}
+
+	/* Pricing cards */
+	.pricing {
+		grid-template-columns: repeat(2, minmax(0, 320px));
+	}
+	.pricing-card p {
+		font-size: 1.05rem;
+	}
+
+	/* Service cards */
+	.service-box p {
+		font-size: 1.05rem;
+	}
+	.service-box img {
+		height: 320px;
 	}
 	body {
 		font-size: 17px;
