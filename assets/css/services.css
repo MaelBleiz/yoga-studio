@@ -48,6 +48,18 @@
     margin-bottom: 10px;
     color: #333;
   }
+
+  .services-goals {
+    text-align: center;
+  }
+
+  .services-goals ul {
+    display: inline-block;
+    text-align: left;
+    margin-left: 0;
+    padding-left: 0;
+    list-style-position: inside;
+  }
   
   .service-grid {
     display: grid;

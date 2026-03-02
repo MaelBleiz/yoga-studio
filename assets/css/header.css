@@ -149,6 +149,6 @@ header {
   }
 
   header nav ul li a {
-    font-size: var(--fontsize-h3);
+    font-size: var(--fontsize-p);
   }
 }
