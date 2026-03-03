@@ -128,7 +128,8 @@
       },
       "blockFull90": {
         "title": "10× Full body massage",
-        "duration": "10-session package (approx. 90 min. each)"
+        "duration": "10-session package (approx. 90 min. each)",
+        "desc": "This treatment covers the entire body, including the back, neck, shoulder blades, legs, arms, and abdomen."
       },
       "chair20": {
         "title": "Chair massage",
@@ -152,12 +153,18 @@
     "headingPrefix": "Our ",
     "headingHighlight": "Address",
     "labels": {
+      "business": "Massage business:",
       "address": "Address:",
       "mobile": "Mobile:",
       "email": "Email:",
+      "registration": "Business registration:",
       "hours": "Opening hours:",
       "days": "Monday to Saturday:",
       "appointment": "By appointment"
+    },
+    "values": {
+      "business": "Miljenko Horvat",
+      "registration": "GISA number 34166826"
     }
   },
   "footer": {

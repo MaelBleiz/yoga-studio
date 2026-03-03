@@ -128,7 +128,8 @@
       },
       "blockFull90": {
         "title": "10× Ganzkörpermassage",
-        "duration": "10er-Block (je ca. 90 Min.)"
+        "duration": "10er-Block (je ca. 90 Min.)",
+        "desc": "Die Behandlung umfasst den gesamten Körper, einschließlich Rücken, Nacken, Schulterblätter, Beine, Arme und Bauch."
       },
       "chair20": {
         "title": "Sitzmassage",
@@ -152,12 +153,18 @@
     "headingPrefix": "Unsere ",
     "headingHighlight": "Adresse",
     "labels": {
+      "business": "Massagebetrieb:",
       "address": "Adresse:",
       "mobile": "Mobil:",
       "email": "E-Mail:",
+      "registration": "Gewerberegistrierung:",
       "hours": "Öffnungszeiten:",
       "days": "Montag bis Samstag:",
       "appointment": "Termin nach Vereinbarung"
+    },
+    "values": {
+      "business": "Massagebetrieb Miljenko Horvat",
+      "registration": "GISA-Zahl 34166826"
     }
   },
   "footer": {
