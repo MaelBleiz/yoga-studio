@@ -19,6 +19,10 @@
     "gallery": {
       "title": "Galerie | Body Vital",
       "description": "Bilder und Eindrücke von Body Vital."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung | Body Vital",
+      "description": "Datenschutzerklärung von Body Vital: Informationen zur Verarbeitung personenbezogener Daten und eingebetteten Drittanbieter-Inhalten wie Google Maps."
     }
   },
   "header": {
@@ -41,6 +45,9 @@
     "about": {
       "headingPrefix": "Über ",
       "headingHighlight": "mich",
+      "short1": "Mein Name ist Miljenko Horvat, und ich arbeite seit 2008 professionell im Bereich Massage. Meine Erfahrung habe ich durch langjährige Praxis sowie durch verschiedene Aus- und Weiterbildungen im In- und Ausland erworben, mit einem klaren Fokus auf Qualität, Sicherheit und einen individuellen Ansatz.",
+      "short2": "Massage ist für mich eine Berufung. Meine Behandlungen sind funktional ausgerichtet und auf Entspannung, Muskelentlastung und die Verbesserung des körperlichen Wohlbefindens fokussiert.",
+      "short3": "Ich bin in Wien tätig, wo ich mein Massagegewerbe am 17.09.2021 offiziell angemeldet habe und über die Berechtigung „Massage eingeschränkt auf klassische Massage“ verfüge.",
       "p1": "Ich heiße Miljenko Horvat und bin seit 2008 als professioneller Masseur tätig. Mein Fachwissen und meine Erfahrung habe ich mir durch langjährige praktische Arbeit sowie durch verschiedene Aus- und Weiterbildungen im In- und Ausland angeeignet, mit einem kontinuierlichen Fokus auf Weiterentwicklung und Qualität in der Körperarbeit.",
       "p2": "Meine erste Ausbildung absolvierte ich in Zagreb in einem Zentrum für manuelle Behandlungen, wo ich auch in einem internationalen Umfeld lernen konnte. Anschließend vertiefte ich mein Wissen durch formale Ausbildungen in klassischer und Sportmassage sowie durch zusätzliche Spezialisierungen im Bereich des Bewegungs- und Muskelapparates. Teile meiner Ausbildung absolvierte ich in Asien, was meinen heutigen ganzheitlichen und funktionalen Ansatz in der Massagearbeit wesentlich geprägt hat.",
       "more1": "Von 2010 bis 2018 war ich saisonal an verschiedenen Orten entlang der kroatischen Küste tätig, unter anderem in Lastovo, Cavtat und Dubrovnik. In dieser Zeit sammelte ich umfangreiche Erfahrung in der Arbeit mit Klientinnen und Klienten mit unterschiedlichen Bedürfnissen und Lebensstilen. Zusätzlich biete ich Massagen auf einem speziellen ergonomischen Massagesessel an, geeignet für Einzelpersonen, Gruppen, Büroumgebungen und Veranstaltungen.",
@@ -194,6 +201,27 @@
     "changesText": "Wir können diese Cookie-Richtlinie gelegentlich aktualisieren. Die jeweils aktuelle Version finden Sie auf dieser Seite.",
     "contactTitle": "Kontakt",
     "contactTextPrefix": "Wenn Sie Fragen zu dieser Cookie-Richtlinie haben, kontaktieren Sie uns unter "
+  },
+  "privacy": {
+    "heading": "Datenschutzerklärung",
+    "intro": "Diese Datenschutzerklärung informiert darüber, wie auf dieser Website personenbezogene Daten verarbeitet werden.",
+    "controllerTitle": "Verantwortlicher",
+    "controllerLabel": "Verantwortlich:",
+    "siteUseTitle": "Zugriffsdaten (Server-Logs)",
+    "siteUseText": "Beim Aufruf dieser Website werden durch den Webserver typischerweise technische Zugriffsdaten verarbeitet (z. B. IP-Adresse, Datum/Uhrzeit, angeforderte Seite, Browser/Endgerät). Dies erfolgt zum Zweck der technischen Bereitstellung, Sicherheit und Fehleranalyse.",
+    "storageTitle": "Lokale Speicherung (Sprachauswahl)",
+    "storageText": "Für die Sprachauswahl speichern wir Ihre Auswahl lokal im Browser (Local Storage). Dabei wird ein Eintrag unter dem Schlüssel \"bodyvital.lang\" gespeichert.",
+    "thirdPartyTitle": "Drittanbieter-Inhalte",
+    "thirdPartyText": "Diese Website bindet Inhalte von Drittanbietern ein, insbesondere Google Maps (eingebettete Karte) sowie Google Fonts/Material Icons. Beim Laden dieser Inhalte baut Ihr Browser eine Verbindung zu Google-Servern auf. Dabei können insbesondere Ihre IP-Adresse sowie technische Informationen über Browser/Endgerät übermittelt werden.",
+    "moreInfoPrefix": "Weitere Informationen:",
+    "noAnalyticsTitle": "Keine Analyse-Tools",
+    "noAnalyticsText": "Wir verwenden auf dieser Website keine Analyse-Tools wie Google Analytics und setzen keine Tracking-Cookies zu Werbezwecken ein.",
+    "rightsTitle": "Ihre Rechte",
+    "rightsText": "Je nach anwendbarem Datenschutzrecht (z. B. DSGVO) haben Sie Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch sowie Datenübertragbarkeit. Zudem besteht ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde.",
+    "changesTitle": "Änderungen",
+    "changesText": "Wir können diese Datenschutzerklärung gelegentlich aktualisieren. Die jeweils aktuelle Version finden Sie auf dieser Seite.",
+    "contactTitle": "Kontakt",
+    "contactTextPrefix": "Bei Fragen zur Datenschutzerklärung kontaktieren Sie uns unter "
   },
   "imprint": {
     "heading": "Impressum",

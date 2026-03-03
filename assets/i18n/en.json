@@ -19,6 +19,10 @@
     "gallery": {
       "title": "Gallery | Body Vital",
       "description": "Images and impressions of Body Vital."
+    },
+    "privacy": {
+      "title": "Privacy Policy | Body Vital",
+      "description": "Body Vital privacy policy: information about personal data processing and embedded third-party content such as Google Maps."
     }
   },
   "header": {
@@ -41,6 +45,9 @@
     "about": {
       "headingPrefix": "About ",
       "headingHighlight": "me",
+	  "short1": "My name is Miljenko Horvat, and I have been working professionally as a massage therapist since 2008. I have gained my experience through many years of practical work and education in Croatia and abroad, with a strong focus on quality, safety, and an individual approach.",
+	  "short2": "I see massage as a calling rather than just a profession. My treatments are functionally oriented, aiming to support relaxation, muscle relief, and overall physical well-being.",
+	  "short3": "I am based in Vienna, where I officially registered my massage business on September 17, 2021, and hold the certification “Massage restricted to classical massage”.",
       "p1": "My name is Miljenko Horvat, and I have been working professionally as a massage therapist since 2008. I have gained my knowledge and experience through many years of practical work and various educational programs in Croatia and abroad, with a continuous focus on learning, development, and quality bodywork.",
       "p2": "I completed my first training in Zagreb at a center for manual treatments, where I also had the opportunity to learn in an international environment. I later expanded my expertise through formal education in classical and sports massage, as well as additional training focused on the musculoskeletal system. Part of my education took place in Asia, which significantly influenced my holistic and functional approach to massage.",
       "more1": "Between 2010 and 2018, I worked seasonally at several locations along the Croatian coast, including Lastovo, Cavtat, and Dubrovnik, gaining extensive experience working with clients of diverse needs and lifestyles. In addition to in-studio treatments, I also provide massage using a special ergonomic massage chair, suitable for individuals, groups, office environments, and events.",
@@ -194,6 +201,27 @@
     "changesText": "We may update this cookie policy from time to time. The current version is available on this page.",
     "contactTitle": "Contact",
     "contactTextPrefix": "If you have questions about this cookie policy, contact us at "
+  },
+  "privacy": {
+    "heading": "Privacy Policy",
+    "intro": "This privacy policy explains how personal data is processed on this website.",
+    "controllerTitle": "Controller",
+    "controllerLabel": "Controller:",
+    "siteUseTitle": "Access data (server logs)",
+    "siteUseText": "When you visit this website, the web server typically processes technical access data (e.g., IP address, date/time, requested page, browser/device). This is done for technical delivery, security, and error analysis.",
+    "storageTitle": "Local storage (language selection)",
+    "storageText": "For language selection, we store your choice locally in your browser (Local Storage). An entry is stored under the key \"bodyvital.lang\".",
+    "thirdPartyTitle": "Third-party content",
+    "thirdPartyText": "This website embeds third-party content, in particular Google Maps (embedded map) and Google Fonts/Material Icons. When these contents load, your browser connects to Google servers. In particular, your IP address and technical information about your browser/device may be transmitted.",
+    "moreInfoPrefix": "More information:",
+    "noAnalyticsTitle": "No analytics tools",
+    "noAnalyticsText": "We do not use analytics tools such as Google Analytics and we do not set advertising tracking cookies on this website.",
+    "rightsTitle": "Your rights",
+    "rightsText": "Depending on applicable data protection law (e.g., GDPR), you may have rights to access, rectification, erasure, restriction of processing, objection, and data portability. You may also have the right to lodge a complaint with a data protection authority.",
+    "changesTitle": "Changes",
+    "changesText": "We may update this privacy policy from time to time. The current version is available on this page.",
+    "contactTitle": "Contact",
+    "contactTextPrefix": "If you have questions about this privacy policy, contact us at "
   },
   "imprint": {
     "heading": "Imprint",

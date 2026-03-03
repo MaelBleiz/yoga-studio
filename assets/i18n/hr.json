@@ -19,6 +19,10 @@
     "gallery": {
       "title": "Galerija | Body Vital",
       "description": "Slike i dojmovi iz Body Vital."
+    },
+    "privacy": {
+      "title": "Politika privatnosti | Body Vital",
+      "description": "Politika privatnosti za Body Vital: informacije o obradi osobnih podataka i ugrađenom sadržaju trećih strana (npr. Google Maps)."
     }
   },
   "header": {
@@ -41,6 +45,9 @@
     "about": {
       "headingPrefix": "O ",
       "headingHighlight": "meni",
+	  "short1": "Zovem se Miljenko Horvat i profesionalno se bavim masažom od 2008. godine. Svoje znanje stjecao sam kroz dugogodišnji praktični rad i edukacije u Hrvatskoj i inozemstvu, uz stalni fokus na kvalitetu, sigurnost i individualan pristup klijentima.",
+	  "short2": "Masažu doživljavam kao poziv, a ne samo kao posao. U svom radu usmjeren sam na funkcionalne tretmane koji pomažu opuštanju, rasterećenju mišića i poboljšanju općeg tjelesnog stanja.",
+	  "short3": "Baziran sam u Beču, gdje sam 17.09.2021. registrirao obrt za masažu i posjedujem ovlaštenje „Massage eingeschränkt auf klassische Massage“.",
       "p1": "Zovem se Miljenko Horvat i masažom se profesionalno bavim od 2008. godine. Svoje znanje i iskustvo stjecao sam kroz dugogodišnji praktični rad i različite edukacije u Hrvatskoj i inozemstvu, uz stalnu želju za učenjem i usavršavanjem u radu s tijelom.",
       "p2": "Svoju prvu edukaciju započeo sam u Zagrebu, u centru za manualne tretmane, gdje sam imao priliku učiti i u međunarodnom okruženju. Nakon toga nadograđivao sam znanje kroz formalne edukacije iz klasične i sportske masaže, kao i dodatne specijalizacije usmjerene na rad s mišićno-koštanim sustavom. Dio svoje edukacije stekao sam i u Aziji, što je dodatno obogatilo moj pristup masaži i razumijevanje cjelovitog rada s tijelom.",
       "more1": "Od 2010. do 2018. godine radio sam sezonski na više lokacija duž hrvatske obale, uključujući Lastovo, Cavtat i Dubrovnik, gdje sam stekao bogato iskustvo rada s klijentima različitih potreba i životnih stilova. Uz rad u salonu, provodio sam i masaže u specijalnoj anatomskoj stolici, prilagođene individualnim i grupnim potrebama, uključujući uredska okruženja i događanja.",
@@ -194,6 +201,27 @@
     "changesText": "Wir können diese Cookie-Richtlinie gelegentlich aktualisieren. Die jeweils aktuelle Version finden Sie auf dieser Seite.",
     "contactTitle": "Kontakt",
     "contactTextPrefix": "Wenn Sie Fragen zu dieser Cookie-Richtlinie haben, kontaktieren Sie uns unter "
+  },
+  "privacy": {
+    "heading": "Politika privatnosti",
+    "intro": "Ova politika privatnosti objašnjava kako se osobni podaci obrađuju na ovoj web stranici.",
+    "controllerTitle": "Voditelj obrade",
+    "controllerLabel": "Voditelj obrade:",
+    "siteUseTitle": "Podaci o pristupu (server logovi)",
+    "siteUseText": "Prilikom posjeta ovoj web stranici web poslužitelj uobičajeno obrađuje tehničke podatke o pristupu (npr. IP adresa, datum/vrijeme, tražena stranica, preglednik/uređaj). To je potrebno za tehničko funkcioniranje stranice, sigurnost i analizu pogrešaka.",
+    "storageTitle": "Lokalna pohrana (odabir jezika)",
+    "storageText": "Za odabir jezika spremamo vaš izbor lokalno u pregledniku (Local Storage). Sprema se zapis pod ključem \"bodyvital.lang\".",
+    "thirdPartyTitle": "Sadržaj trećih strana",
+    "thirdPartyText": "Ova web stranica uključuje sadržaj trećih strana, posebno Google Maps (ugrađena karta) te Google Fonts/Material Icons. Prilikom učitavanja ovog sadržaja vaš preglednik uspostavlja vezu s Google poslužiteljima, pri čemu se mogu prenijeti IP adresa i tehničke informacije o pregledniku/uređaju.",
+    "moreInfoPrefix": "Više informacija:",
+    "noAnalyticsTitle": "Bez analitičkih alata",
+    "noAnalyticsText": "Na ovoj web stranici ne koristimo analitičke alate poput Google Analyticsa i ne postavljamo reklamne tracking kolačiće.",
+    "rightsTitle": "Vaša prava",
+    "rightsText": "Ovisno o primjenjivom zakonu o zaštiti podataka (npr. GDPR), možete imati prava na pristup, ispravak, brisanje, ograničenje obrade, prigovor i prenosivost podataka. Također možete podnijeti pritužbu nadležnom tijelu za zaštitu podataka.",
+    "changesTitle": "Promjene",
+    "changesText": "Ovu politiku privatnosti možemo povremeno ažurirati. Trenutna verzija dostupna je na ovoj stranici.",
+    "contactTitle": "Kontakt",
+    "contactTextPrefix": "Ako imate pitanja o politici privatnosti, kontaktirajte nas na "
   },
   "imprint": {
     "heading": "Impressum",
