@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "home": {
+      "title": "Body Vital | Masaža i prevencija",
+      "description": "Dobrodošli u Body Vital."
+    },
+    "cookies": {
+      "title": "Pravila o kolačićima | Body Vital",
+      "description": "Pravila o kolačićima za Body Vital: informacije o kolačićima i ugrađenom sadržaju trećih strana (npr. Google Maps)."
+    },
+    "imprint": {
+      "title": "Impressum | Body Vital",
+      "description": "Impressum za Body Vital."
+    },
+    "contact": {
+      "title": "Kontakt | Body Vital",
+      "description": "Kontaktirajte Body Vital."
+    },
+    "gallery": {
+      "title": "Galerija | Body Vital",
+      "description": "Slike i dojmovi iz Body Vital."
+    }
+  },
+  "header": {
+    "homeAria": "Na početnu stranicu",
+    "logoAlt": "Body Vital logo",
+    "sloganAlt": "Body Vital slogan",
+    "menuAria": "Otvori izbornik"
+  },
+  "nav": {
+    "home": "Početna",
+    "treatments": "Tretmani",
+    "prices": "Cjenik",
+    "contact": "Kontakt"
+  },
+  "common": {
+    "learnMore": "Saznajte više",
+    "showLess": "Prikaži manje"
+  },
+  "home": {
+    "about": {
+      "headingPrefix": "O ",
+      "headingHighlight": "meni",
+      "p1": "Zovem se Miljenko Horvat i masažom se profesionalno bavim od 2008. godine. Svoje znanje i iskustvo stjecao sam kroz dugogodišnji praktični rad i različite edukacije u Hrvatskoj i inozemstvu, uz stalnu želju za učenjem i usavršavanjem u radu s tijelom.",
+      "p2": "Svoju prvu edukaciju započeo sam u Zagrebu, u centru za manualne tretmane, gdje sam imao priliku učiti i u međunarodnom okruženju. Nakon toga nadograđivao sam znanje kroz formalne edukacije iz klasične i sportske masaže, kao i dodatne specijalizacije usmjerene na rad s mišićno-koštanim sustavom. Dio svoje edukacije stekao sam i u Aziji, što je dodatno obogatilo moj pristup masaži i razumijevanje cjelovitog rada s tijelom.",
+      "more1": "Od 2010. do 2018. godine radio sam sezonski na više lokacija duž hrvatske obale, uključujući Lastovo, Cavtat i Dubrovnik, gdje sam stekao bogato iskustvo rada s klijentima različitih potreba i životnih stilova. Uz rad u salonu, provodio sam i masaže u specijalnoj anatomskoj stolici, prilagođene individualnim i grupnim potrebama, uključujući uredska okruženja i događanja.",
+      "more2": "Masažu doživljavam kao poziv, a ne samo kao posao. U svom radu naglasak stavljam na individualan pristup, sigurnost i kvalitetu tretmana, s ciljem dugoročnog poboljšanja fizičkog stanja i općeg osjećaja dobrobiti kod klijenata.",
+      "more3": "Trenutno sam baziran u Beču, gdje sam 17. rujna 2021. godine registrirao obrt za masažu. Prije otvaranja obrta u Austriji završio sam i certificiranje za \"Massage eingeschränkt auf klassische Massage\", u skladu s važećim austrijskim propisima.",
+      "toggleMore": "Saznajte više",
+      "imageAlt": "Body Vital"
+    }
+  },
+  "services": {
+    "heading": "Behandlungen",
+    "cards": {
+      "c30": {
+        "title": "30 Minuten – Gezielte Behandlung des Oberkörpers",
+        "imgAlt": "30 Minuten Massage",
+        "p1": "Diese Behandlung konzentriert sich auf Rücken, Nacken und Schulterblattbereich.",
+        "more": "Ideal zur schnellen Lösung von Muskelverspannungen, die durch langes Sitzen, Stress oder körperliche Belastung entstehen. Intensität und Fokus werden individuell angepasst."
+      },
+      "c60": {
+        "title": "60 Minuten – Ganzkörperbehandlung",
+        "imgAlt": "60 Minuten Ganzkörpermassage",
+        "p1": "Die Behandlung umfasst den gesamten Körper, einschließlich Rücken, Nacken, Schulterblätter, Beine, Arme und Bauch.",
+        "more": "Ziel ist eine ganzheitliche Muskelentspannung, die Förderung der Durchblutung und ein ausgeglichenes Körpergefühl. Die Behandlung wird individuell auf die Bedürfnisse der Klientin bzw. des Klienten abgestimmt."
+      },
+      "c90": {
+        "title": "90 Minuten – Individuelle Intensivbehandlung",
+        "imgAlt": "90 Minuten Intensivbehandlung",
+        "p1": "Eine verlängerte Behandlung des gesamten Körpers mit zusätzlichem Fokus nach Wunsch.",
+        "more": "Nach Absprache kann die Behandlung auch Gesicht, Füße sowie Hot-Stone-Elemente beinhalten. Diese Option bietet maximale Entspannung und eine vollständig individuelle Behandlung."
+      },
+      "chair": {
+        "title": "Sitzmassage – Büro- & Eventmassage",
+        "imgAlt": "Sitzmassage",
+        "p1": "Die Sitzmassage auf einem ergonomischen, tragbaren Massagesessel ist eine effektive und zugleich unkomplizierte Methode, um Verspannungen zu lösen und neue Energie zu gewinnen.",
+        "more1": "Schon 15 bis 30 Minuten reichen aus, um Beschwerden im Nacken-, Schulter- und Rückenbereich gezielt zu lindern. Behandelt werden Kopf, Nacken, Schultern, Rücken, Arme und Hände – jene Bereiche, die durch langes Sitzen und konzentrierte Bildschirmarbeit besonders beansprucht werden.",
+        "more2": "Die Massage erfolgt bekleidet und ohne Öl. Ein Umziehen ist nicht erforderlich, wodurch sich die Sitzmassage ideal für den Einsatz im Büro, bei Veranstaltungen oder direkt beim Kunden vor Ort eignet.",
+        "more3": "Als regelmäßiges Angebot im Unternehmen oder als Ergänzung bei Events trägt die Sitzmassage spürbar zum Wohlbefinden und zur Entlastung im Arbeitsalltag bei."
+      }
+    },
+    "intro": {
+      "p1": "Die angebotenen Behandlungen sind auf Muskelentspannung, Spannungsreduktion und die Verbesserung des allgemeinen körperlichen Wohlbefindens ausgerichtet. Jede Behandlung wird individuell an die Bedürfnisse Jeder Person angepasst, unter Berücksichtigung des aktuellen körperlichen Zustands, des Lebensstils und persönlicher Ziele.",
+      "p2": "Die Arbeit basiert auf dem klassischen Massageansatz, mit besonderem Fokus auf Sicherheit, Qualität und funktionelle Wirkung. Die Intensität der Massage wird individuell abgestimmt – von sanften, entspannenden Behandlungen bis hin zu intensiverer Arbeit an stark beanspruchten Muskelbereichen.",
+      "goalsTitle": "Ziel der Behandlungen:",
+      "goals": {
+        "g1": "Entspannung der Muskulatur",
+        "g2": "Förderung der Durchblutung",
+        "g3": "Reduktion von Alltagsstress",
+        "g4": "Verbesserung der Beweglichkeit und des Körpergefühls"
+      },
+      "p3": "Neben Behandlungen im Massageraum biete ich auch Massagen auf einem speziellen ergonomischen Massagesessel an, ideal für Bürobereich, Gruppen und Veranstaltungen, angepasst an die jeweiligen Anforderungen."
+    }
+  },
+  "prices": {
+    "headingPrefix": "Unsere ",
+    "headingHighlight": "Preise",
+    "chairHeadingPrefix": "Preisliste ",
+    "chairHeadingHighlight": "Sitzmassage",
+    "ctaAppointment": "Termin anfragen",
+    "ctaBlock": "Block anfragen",
+    "cards": {
+      "partial": {
+        "title": "Teilkörpermassage",
+        "duration": "ca. 30 Min.",
+        "desc": "Diese Behandlung konzentriert sich auf Rücken, Nacken und Schulterblattbereich."
+      },
+      "full60": {
+        "title": "Ganzkörpermassage",
+        "duration": "ca. 60 Min.",
+        "desc": "Die Behandlung umfasst den gesamten Körper, einschließlich Rücken, Nacken, Schulterblätter, Beine, Arme und Bauch."
+      },
+      "full90": {
+        "title": "Ganzkörpermassage",
+        "duration": "ca. 90 Min.",
+        "desc": "Die Behandlung umfasst den gesamten Körper, einschließlich Rücken, Nacken, Schulterblätter, Beine, Arme und Bauch."
+      },
+      "blockPartial": {
+        "title": "10× Teilkörpermassage",
+        "duration": "10er-Block (je ca. 30 Min.)",
+        "desc": "Diese Behandlung konzentriert sich auf Rücken, Nacken und Schulterblattbereich."
+      },
+      "blockFull60": {
+        "title": "10× Ganzkörpermassage",
+        "duration": "10er-Block (je ca. 60 Min.)",
+        "desc": "Die Behandlung umfasst den gesamten Körper, einschließlich Rücken, Nacken, Schulterblätter, Beine, Arme und Bauch."
+      },
+      "blockFull90": {
+        "title": "10× Ganzkörpermassage",
+        "duration": "10er-Block (je ca. 90 Min.)"
+      },
+      "chair20": {
+        "title": "Sitzmassage",
+        "duration": "ca. 20 Min."
+      },
+      "chair30": {
+        "title": "Sitzmassage",
+        "duration": "ca. 30 Min."
+      },
+      "group4to7": {
+        "title": "4–7 Personen",
+        "duration": "ca. 20/30 Min."
+      },
+      "group8plus": {
+        "title": "ab 8 Personen",
+        "duration": "ca. 20/30 Min."
+      }
+    }
+  },
+  "location": {
+    "headingPrefix": "Unsere ",
+    "headingHighlight": "Adresse",
+    "labels": {
+      "address": "Adresse:",
+      "mobile": "Mobil:",
+      "email": "E-Mail:",
+      "hours": "Öffnungszeiten:",
+      "days": "Montag bis Samstag:",
+      "appointment": "Termin nach Vereinbarung"
+    }
+  },
+  "footer": {
+    "imprint": "Impressum",
+    "cookies": "Cookie-Richtlinie",
+    "privacy": "Privacy Policy",
+    "copyrightPrefix": "© Vital Body 2026. Website von ",
+    "copyrightSuffix": " erstellt."
+  },
+  "cookies": {
+    "heading": "Cookie-Richtlinie",
+    "intro": "Diese Cookie-Richtlinie erklärt, wie Cookies und ähnliche Technologien auf dieser Website verwendet werden.",
+    "whatTitle": "Was sind Cookies?",
+    "whatText": "Cookies sind kleine Textdateien, die beim Besuch einer Website auf Ihrem Endgerät gespeichert werden können. Zusätzlich können auch ähnliche Technologien (z. B. lokale Speicher im Browser) eingesetzt werden.",
+    "essentialTitle": "Technisch erforderliche Cookies",
+    "essentialText": "Wir können technisch erforderliche Cookies einsetzen, um grundlegende Funktionen der Website bereitzustellen. Welche Cookies im Einzelfall gesetzt werden, hängt auch von Ihrem Browser und Ihren Einstellungen ab.",
+    "thirdTitle": "Drittanbieter-Inhalte (Google Maps, Google Fonts)",
+    "thirdP1": "Auf dieser Website sind Inhalte von Drittanbietern eingebunden. Insbesondere verwenden wir eine eingebettete Karte von Google Maps (Google Ireland Limited). Beim Laden der Karte wird eine Verbindung zu Servern von Google hergestellt. Dabei können insbesondere Ihre IP-Adresse, technische Informationen zu Ihrem Browser/Endgerät sowie die aufgerufene Seite an Google übermittelt werden. Google kann dabei Cookies setzen oder auslesen.",
+    "thirdP2": "Außerdem werden externe Schriftarten/Icons von Google (z. B. Google Fonts) geladen. Auch dabei wird eine Verbindung zu Google hergestellt, wodurch ähnliche Daten (z. B. IP-Adresse) übertragen werden können.",
+    "moreInfoPrefix": "Weitere Informationen:",
+    "googlePrivacy": "Google Datenschutzerklärung",
+    "and": "und",
+    "googleCookies": "Informationen zu Cookies bei Google",
+    "manageTitle": "Wie können Sie Cookies verwalten?",
+    "manageText": "Die meisten Browser erlauben es Ihnen, Cookies zu blockieren, zu löschen oder nur eingeschränkt zuzulassen. Bitte beachten Sie, dass bei deaktivierten Cookies bzw. blockierten Drittanbieter-Inhalten einzelne Funktionen (z. B. die Kartenanzeige) möglicherweise nicht wie vorgesehen funktionieren.",
+    "changesTitle": "Änderungen dieser Cookie-Richtlinie",
+    "changesText": "Wir können diese Cookie-Richtlinie gelegentlich aktualisieren. Die jeweils aktuelle Version finden Sie auf dieser Seite.",
+    "contactTitle": "Kontakt",
+    "contactTextPrefix": "Wenn Sie Fragen zu dieser Cookie-Richtlinie haben, kontaktieren Sie uns unter "
+  },
+  "imprint": {
+    "heading": "Impressum",
+    "labels": {
+      "owner": "Inhaber / Unternehmer:",
+      "company": "Unternehmensbezeichnung:",
+      "address": "Adresse:",
+      "mobile": "Mobil:",
+      "email": "E-Mail:",
+      "registration": "Gewerberegistrierung:",
+      "hours": "Öffnungszeiten:",
+      "days": "Montag bis Samstag:",
+      "appointment": "Termin nach Vereinbarung"
+    }
+  },
+  "contact": {
+    "heading": "Kontakt",
+    "labels": {
+      "name": "Name:",
+      "email": "Email:",
+      "message": "Nachricht:"
+    },
+    "submit": "Senden"
+  },
+  "gallery": {
+    "heading": "Galerie"
+  }
+}

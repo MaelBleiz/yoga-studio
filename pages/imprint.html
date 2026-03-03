@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Real Estate Template</title>
+    <title data-i18n="meta.imprint.title">Impressum | Body Vital</title>
 
 <!-- Meta Description for Screen Readers & SEO -->
-<meta name="description" content="Welcome to our website. Explore our services, check out reviews, view pricing, and contact us today.">
+<meta name="description" data-i18n-content="meta.imprint.description" content="Impressum von Body Vital.">
 
     <!-- Link CSS -->
     <link rel="stylesheet" href="../assets/css/styles.css">
@@ -22,6 +22,7 @@
     <link rel="icon" type="image/png" href="../assets/images/logo.png">
 
     <!-- Load JavaScript -->
+    <script defer src="../assets/js/i18n.js"></script>
     <script defer src="../assets/js/loadComponents.js"></script>
     <script src="../assets/js/main.js" defer></script>
 </head>
@@ -34,19 +35,19 @@
 
         
 <div aria-labelledby="imprint-heading">
-    <h2 id="imprint-heading">IMPRINT</h2>
+    <h2 id="imprint-heading" data-i18n="imprint.heading">Impressum</h2>
     <p>
-        Inhaber / Unternehmer: Miljenko Horvat<br>
-        Unternehmensbezeichnung: Massagebetrieb Miljenko Horvat<br>
-        Adresse: Florianigasse 73, 1080 Wien, Österreich<br>
-        Mobil: +43 664 99 00 59 26<br>
-        E-Mail: <a href="mailto:info@bodyvital-massage.com">info@bodyvital-massage.com</a><br>
-        Gewerberegistrierung: GISA-Zahl 34166826
+        <span data-i18n="imprint.labels.owner">Inhaber / Unternehmer:</span> Miljenko Horvat<br>
+        <span data-i18n="imprint.labels.company">Unternehmensbezeichnung:</span> Massagebetrieb Miljenko Horvat<br>
+        <span data-i18n="imprint.labels.address">Adresse:</span> Florianigasse 73, 1080 Wien, Österreich<br>
+        <span data-i18n="imprint.labels.mobile">Mobil:</span> +43 664 99 00 59 26<br>
+        <span data-i18n="imprint.labels.email">E-Mail:</span> <a href="mailto:info@bodyvital-massage.com">info@bodyvital-massage.com</a><br>
+        <span data-i18n="imprint.labels.registration">Gewerberegistrierung:</span> GISA-Zahl 34166826
     </p>
     <p>
-        Öffnungszeiten:<br>
-        Montag bis Samstag: 8:00 – 20:00 Uhr<br>
-        Termin nach Vereinbarung
+        <span data-i18n="imprint.labels.hours">Öffnungszeiten:</span><br>
+        <span data-i18n="imprint.labels.days">Montag bis Samstag:</span> 8:00 – 20:00 Uhr<br>
+        <span data-i18n="imprint.labels.appointment">Termin nach Vereinbarung</span>
     </p>
 </div>
     </main>

@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "home": {
+      "title": "Body Vital | Massage and Prevention",
+      "description": "Welcome to Body Vital."
+    },
+    "cookies": {
+      "title": "Cookie Policy | Body Vital",
+      "description": "Body Vital cookie policy: information about cookies and embedded third-party content such as Google Maps."
+    },
+    "imprint": {
+      "title": "Imprint | Body Vital",
+      "description": "Imprint of Body Vital."
+    },
+    "contact": {
+      "title": "Contact | Body Vital",
+      "description": "Contact Body Vital."
+    },
+    "gallery": {
+      "title": "Gallery | Body Vital",
+      "description": "Images and impressions of Body Vital."
+    }
+  },
+  "header": {
+    "homeAria": "Go to homepage",
+    "logoAlt": "Body Vital logo",
+    "sloganAlt": "Body Vital slogan",
+    "menuAria": "Open menu"
+  },
+  "nav": {
+    "home": "Home",
+    "treatments": "Treatments",
+    "prices": "Prices",
+    "contact": "Contact"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "showLess": "Show less"
+  },
+  "home": {
+    "about": {
+      "headingPrefix": "About ",
+      "headingHighlight": "me",
+      "p1": "My name is Miljenko Horvat, and I have been working professionally as a massage therapist since 2008. I have gained my knowledge and experience through many years of practical work and various educational programs in Croatia and abroad, with a continuous focus on learning, development, and quality bodywork.",
+      "p2": "I completed my first training in Zagreb at a center for manual treatments, where I also had the opportunity to learn in an international environment. I later expanded my expertise through formal education in classical and sports massage, as well as additional training focused on the musculoskeletal system. Part of my education took place in Asia, which significantly influenced my holistic and functional approach to massage.",
+      "more1": "Between 2010 and 2018, I worked seasonally at several locations along the Croatian coast, including Lastovo, Cavtat, and Dubrovnik, gaining extensive experience working with clients of diverse needs and lifestyles. In addition to in-studio treatments, I also provide massage using a special ergonomic massage chair, suitable for individuals, groups, office environments, and events.",
+      "more2": "I consider massage to be a calling rather than just a profession. My work is based on an individual approach, safety, and high treatment quality, with the aim of achieving long-term improvement in physical condition and overall well-being.",
+      "more3": "I am currently based in Vienna, where I officially registered my massage business on September 17, 2021. Prior to registering my business in Austria, I completed the required certification for \"Massage restricted to classical massage\", in accordance with Austrian regulations.",
+      "toggleMore": "Learn more",
+      "imageAlt": "Body Vital"
+    }
+  },
+  "services": {
+    "heading": "Treatments",
+    "cards": {
+      "c30": {
+        "title": "30 minutes – Targeted upper body treatment",
+        "imgAlt": "30-minute massage",
+        "p1": "This treatment focuses on the back, neck, and shoulder blade area.",
+        "more": "Ideal for quick relief from muscle tension caused by prolonged sitting, stress, or physical strain. The intensity and focus are adjusted to the client’s individual needs."
+      },
+      "c60": {
+        "title": "60 minutes – Full-body treatment",
+        "imgAlt": "60-minute full-body massage",
+        "p1": "This treatment covers the entire body, including the back, neck, shoulder blades, legs, arms, and abdomen.",
+        "more": "The goal is overall muscle relaxation, improved circulation, and a balanced body feeling. The session is adapted to the client’s preferences and current physical condition."
+      },
+      "c90": {
+        "title": "90 minutes – Extended customized treatment",
+        "imgAlt": "90-minute intensive treatment",
+        "p1": "An extended full body treatment with the option to focus on additional areas according to the client’s wishes.",
+        "more": "By agreement, the treatment may also include the face, feet, and hot stone elements. This option allows for deeper relaxation and a fully individualized experience."
+      },
+      "chair": {
+        "title": "Chair Massage – Office & Event Massage",
+        "imgAlt": "Chair massage",
+        "p1": "Chair massage on an ergonomic, portable massage chair is an effective and convenient method to relieve tension and restore energy.",
+        "more1": "Even 15 to 30 minutes are enough to specifically reduce discomfort in the neck, shoulders, and back. The treatment focuses on the head, neck, shoulders, back, arms, and hands – areas that are particularly strained by prolonged sitting and intensive computer work.",
+        "more2": "The massage is performed fully clothed and without the use of oils. No changing is required, making chair massage ideal for offices, corporate settings, events, or on-site client visits.",
+        "more3": "As a regular workplace wellness offer or as part of an event, chair massage contributes noticeably to well-being and relief in everyday working life."
+      }
+    },
+    "intro": {
+      "p1": "The treatments I offer are focused on muscle relaxation, tension relief, and improving overall physical well-being. Each session is individually adapted to the client’s needs, taking into account their current physical condition, lifestyle, and personal goals.",
+      "p2": "My work is based on a classical massage approach, with a strong emphasis on safety, quality, and functional results. The intensity of the treatment is adjusted in consultation with the client, ranging from gentle, relaxing sessions to more focused work on tense muscle areas.",
+      "goalsTitle": "Treatment benefits include:",
+      "goals": {
+        "g1": "relaxation of tense muscles",
+        "g2": "improved circulation",
+        "g3": "relief from everyday stress",
+        "g4": "enhanced mobility and a lighter body feeling"
+      },
+      "p3": "In addition to in-studio treatments, I also offer massage using a special ergonomic massage chair, suitable for office environments, groups, and events, tailored to individual client needs."
+    }
+  },
+  "prices": {
+    "headingPrefix": "Our ",
+    "headingHighlight": "Prices",
+    "chairHeadingPrefix": "Price list ",
+    "chairHeadingHighlight": "Chair massage",
+    "ctaAppointment": "Request appointment",
+    "ctaBlock": "Request package",
+    "cards": {
+      "partial": {
+        "title": "Partial body massage",
+        "duration": "approx. 30 min.",
+        "desc": "This treatment focuses on the back, neck and shoulder blade area."
+      },
+      "full60": {
+        "title": "Full body massage",
+        "duration": "approx. 60 min.",
+        "desc": "This treatment includes the whole body, including back, neck, shoulders, legs, arms and abdomen."
+      },
+      "full90": {
+        "title": "Full body massage",
+        "duration": "approx. 90 min.",
+        "desc": "This treatment includes the whole body, including back, neck, shoulders, legs, arms and abdomen."
+      },
+      "blockPartial": {
+        "title": "10× Partial body massage",
+        "duration": "10-session package (approx. 30 min. each)",
+        "desc": "This treatment focuses on the back, neck and shoulder blade area."
+      },
+      "blockFull60": {
+        "title": "10× Full body massage",
+        "duration": "10-session package (approx. 60 min. each)",
+        "desc": "This treatment includes the whole body, including back, neck, shoulders, legs, arms and abdomen."
+      },
+      "blockFull90": {
+        "title": "10× Full body massage",
+        "duration": "10-session package (approx. 90 min. each)"
+      },
+      "chair20": {
+        "title": "Chair massage",
+        "duration": "approx. 20 min."
+      },
+      "chair30": {
+        "title": "Chair massage",
+        "duration": "approx. 30 min."
+      },
+      "group4to7": {
+        "title": "4–7 people",
+        "duration": "approx. 20/30 min."
+      },
+      "group8plus": {
+        "title": "8+ people",
+        "duration": "approx. 20/30 min."
+      }
+    }
+  },
+  "location": {
+    "headingPrefix": "Our ",
+    "headingHighlight": "Address",
+    "labels": {
+      "address": "Address:",
+      "mobile": "Mobile:",
+      "email": "Email:",
+      "hours": "Opening hours:",
+      "days": "Monday to Saturday:",
+      "appointment": "By appointment"
+    }
+  },
+  "footer": {
+    "imprint": "Imprint",
+    "cookies": "Cookie Policy",
+    "privacy": "Privacy Policy",
+    "copyrightPrefix": "© Vital Body 2026. Website by ",
+    "copyrightSuffix": "."
+  },
+  "cookies": {
+    "heading": "Cookie Policy",
+    "intro": "This cookie policy explains how cookies and similar technologies are used on this website.",
+    "whatTitle": "What are cookies?",
+    "whatText": "Cookies are small text files that may be stored on your device when visiting a website.",
+    "essentialTitle": "Strictly necessary cookies",
+    "essentialText": "We may use strictly necessary cookies to provide basic website functionality.",
+    "thirdTitle": "Third-party content (Google Maps, Google Fonts)",
+    "thirdP1": "This website includes third-party content, in particular an embedded Google Maps map.",
+    "thirdP2": "External fonts/icons from Google may also be loaded.",
+    "moreInfoPrefix": "More information:",
+    "googlePrivacy": "Google Privacy Policy",
+    "and": "and",
+    "googleCookies": "Google cookie information",
+    "manageTitle": "How can you manage cookies?",
+    "manageText": "Most browsers allow you to block or delete cookies. If cookies or third-party content are disabled, some features (e.g. the map) may not work as intended.",
+    "changesTitle": "Changes to this cookie policy",
+    "changesText": "We may update this cookie policy from time to time. The current version is available on this page.",
+    "contactTitle": "Contact",
+    "contactTextPrefix": "If you have questions about this cookie policy, contact us at "
+  },
+  "imprint": {
+    "heading": "Imprint",
+    "labels": {
+      "owner": "Owner / operator:",
+      "company": "Company name:",
+      "address": "Address:",
+      "mobile": "Mobile:",
+      "email": "Email:",
+      "registration": "Business registration:",
+      "hours": "Opening hours:",
+      "days": "Monday to Saturday:",
+      "appointment": "By appointment"
+    }
+  },
+  "contact": {
+    "heading": "Contact",
+    "labels": {
+      "name": "Name:",
+      "email": "Email:",
+      "message": "Message:"
+    },
+    "submit": "Send"
+  },
+  "gallery": {
+    "heading": "Gallery"
+  }
+}
